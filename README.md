@@ -57,7 +57,7 @@ Add a project screenshot to the repository and update the path below:
 - **Name:** [Parwiz]
 - **Email:** [parwiz.zebaji97@gmail.com]
 - **GitHub:** [zebaki97]
-- **LinkedIn:** [parwiz zebaki]
+- **LinkedIn:** [https://www.linkedin.com/in/parwiz-zebaki-4b2912363/]
 
 ## 📄 License
 
