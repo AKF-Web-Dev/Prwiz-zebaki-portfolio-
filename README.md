@@ -56,10 +56,10 @@ Add a project screenshot to the repository and update the path below:
 
 ## 👤 About Me
 
-- **Name:** [Parwiz]
-- **Email:** [parwiz.zebaji97@gmail.com]
-- **GitHub:** [https://github.com/zebaki97]
-- **LinkedIn:** [https://www.linkedin.com/in/parwiz-zebaki-4b2912363/]
+- **Name:** Parwiz
+- **Email:** parwiz.zebaji97@gmail.com
+- **GitHub:** https://github.com/zebaki97
+- **LinkedIn:** https://www.linkedin.com/in/parwiz-zebaki-4b2912363/
 
 ## 📄 License
 
