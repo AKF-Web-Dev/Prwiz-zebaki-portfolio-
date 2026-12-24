@@ -47,6 +47,8 @@ Open `index.html` in your browser.
 ## 🖼️ Preview
 
 Add a project screenshot to the repository and update the path below:
+<img width="1906" height="899" alt="image" src="https://github.com/user-attachments/assets/2776fe8a-26b5-4f51-8c08-f6f74a972096" />
+
 
 \`\`\`md
 ![Portfolio preview](assets/images/portfolio-preview.png)
